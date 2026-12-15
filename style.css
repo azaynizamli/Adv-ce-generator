@@ -1,0 +1,141 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --page-bg: #202733;
+  --card-bg: #313a49;
+  --main-text: #cee3e9;
+  --accent: #53ffaa;
+  --muted: #4f5d74;
+}
+
+body {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: var(--page-bg);
+  font-family: "Manrope", sans-serif;
+}
+
+.advice-card {
+  position: relative;
+  width: min(100%, 540px);
+  min-height: 315px;
+  padding: 48px 48px 72px;
+  text-align: center;
+  background: var(--card-bg);
+  border-radius: 16px;
+  box-shadow: 0 24px 48px rgba(0, 0, 0, 0.12);
+}
+
+.advice-label {
+  margin-bottom: 24px;
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 4px;
+}
+
+.advice-text {
+  color: var(--main-text);
+  font-size: 28px;
+  font-weight: 800;
+  line-height: 1.45;
+  overflow-wrap: break-word;
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 36px;
+}
+
+.divider span {
+  height: 1px;
+  flex: 1;
+  background: var(--muted);
+}
+
+.divider svg {
+  width: 24px;
+  height: 16px;
+  fill: var(--main-text);
+}
+
+.dice-button {
+  position: absolute;
+  left: 50%;
+  bottom: -32px;
+  display: grid;
+  place-items: center;
+  width: 64px;
+  height: 64px;
+  transform: translateX(-50%);
+  border: 0;
+  border-radius: 50%;
+  background: var(--accent);
+  cursor: pointer;
+  transition: box-shadow 180ms ease, transform 180ms ease;
+}
+
+.dice-button svg {
+  width: 24px;
+  height: 24px;
+  fill: var(--page-bg);
+}
+
+.dice-button:hover {
+  box-shadow: 0 0 32px rgba(83, 255, 170, 0.7);
+}
+
+.dice-button:active {
+  transform: translateX(-50%) scale(0.94);
+}
+
+.dice-button:focus-visible {
+  outline: 3px solid white;
+  outline-offset: 4px;
+}
+
+.dice-button:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+.status-message {
+  min-height: 18px;
+  margin-top: 18px;
+  color: var(--main-text);
+  font-size: 12px;
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 16px;
+  }
+
+  .advice-card {
+    min-height: 300px;
+    padding: 40px 24px 68px;
+    border-radius: 12px;
+  }
+
+  .advice-label {
+    margin-bottom: 24px;
+    font-size: 11px;
+    letter-spacing: 3px;
+  }
+
+  .advice-text {
+    font-size: 24px;
+  }
+
+  .divider {
+    margin-top: 30px;
+  }
+}

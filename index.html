@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A simple advice generator app.">
+  <title>Advice Generator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="advice-card" aria-labelledby="advice-title">
+    <p class="advice-label" id="advice-title">ADVICE <span id="advice-id">#117</span></p>
+
+    <blockquote class="advice-text" id="advice-text" aria-live="polite">
+      Loading advice...
+    </blockquote>
+
+    <div class="divider" aria-hidden="true">
+      <span></span>
+      <svg viewBox="0 0 24 16" role="img" aria-label="Pause symbol">
+        <rect x="3" y="1" width="6" height="14" rx="2"></rect>
+        <rect x="15" y="1" width="6" height="14" rx="2"></rect>
+      </svg>
+      <span></span>
+    </div>
+
+    <button class="dice-button" id="new-advice" type="button" aria-label="Get new advice">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M19.4 3H4.6A1.6 1.6 0 0 0 3 4.6v14.8A1.6 1.6 0 0 0 4.6 21h14.8a1.6 1.6 0 0 0 1.6-1.6V4.6A1.6 1.6 0 0 0 19.4 3ZM7.5 8a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3Zm9 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3Zm-9 11a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3Zm9 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3Zm-4.5-5.5a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3Z"></path>
+      </svg>
+    </button>
+    <p class="status-message" id="status-message" role="status"></p>
+  </main>
+</body>
+</html>
